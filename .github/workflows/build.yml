@@ -20,7 +20,7 @@ jobs:
       - name: Build
         run: mvn -B clean test -Dselenide.headless=true; mvn -B org.apache.maven.plugins:maven-surefire-report-plugin:3.4.0:report-only -e
       - name: Upload test artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         if: failure()
         with:
           name: test-report
